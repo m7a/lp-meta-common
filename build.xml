@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project default="build">
+
+<!-- METAPACKGAGE FIXED CONF -->
+<property name="masysma.target"    value="_"/>
+<property name="mdpc.section"      value="metapackages"/>
+<property name="mdpc.arch"         value="all"/>
+<property name="mdpc.file.install" value=""/>
+
+<!-- METAPACKGAGE SPECIFIC DETAILS -->
+<property name="mdpc.name" value="mdvl-meta-common"/>
+<property name="mdpc.depends"
+	>mdvl-meta-reduced, inkscape, apache2, alsa-tools, alsa-utils,
+	libreoffice, hugin, sane-utils, gimp-dds, mesa-utils,
+	gimp-plugin-registry, geda-gschem, icewm, sqlitebrowser, valgrind,
+	xserver-xorg-video-all, thunar, xarchiver, pdfposter, highlight, gimp,
+	glances, vlc, zenity, cups, libcups2, libasound2-plugins, visualvm,
+	dstat, courier-base, vim-latexsuite, deborphan, gmtp, fail2ban,
+	dovecot-sieve, mousepad, streamripper, dia, tesseract-ocr,
+	libjava3d-java, caca-utils, figlet, libgxps-utils, offlineimap,
+	scantailor, maim, chromium, dillo, firmware-realtek, firmware-ipw2x00,
+	firmware-intelwimax, firmware-atheros, firmware-iwlwifi,
+	firmware-ralink, firmware-qlogic, firmware-netxen,
+	network-manager-gnome, mplayer, ada-reference-manual-2012, maxima,
+	setserial, minicom, virt-manager, qemu, qemu-kvm, libvirt-clients,
+	libvirt0, libvirt-daemon, libvirt-daemon-system texlive-base,
+	texlive-binaries, texlive-extra-utils, texlive-font-utils,
+	texlive-fonts-extra, texlive-fonts-recommended, texlive-games,
+	texlive-generic-extra, texlive-generic-recommended, texlive-lang-german,
+	texlive-latex-base, texlive-latex-extra, texlive-latex-recommended,
+	texlive-science | texlive-math-extra, texlive-pictures,
+	texlive-pstricks, texlive-science, xscreensaver-data-extra, zpaq,
+	mdvl-ma-capsblinker, mdvl-open-cl-info, mdvl-maerct</property>
+<property name="mdpc.recommends"
+	>alsa-oss:i386, umlet, openshot, eog, xawtv</property>
+<property name="mdpc.descrs"
+	>MDVL Metapackage for DVD installations</property>
+<property name="mdpc.descrl">
+ This package depends on all necessary parts to build a fully-featured MDVL
+ DVD. Being constrained in space, some rarely-used features are missing. 
+</property>
+
+<!-- CI INTEGRATION -->
+<target name="package_triggered" depends="package">
+	<property name="masysma.ci.trigger" value="newver"/>
+</target>
+
+<!-- CONST TPL IMPORT -->
+<property environment="env"/>
+<condition property="masysma.internal.includepath.rel" value="${env.MDVL_CI_PHOENIX_ROOT}" else=".."><isset property="env.MDVL_CI_PHOENIX_ROOT"/></condition>
+<property name="masysma.internal.includepath" location="${masysma.internal.includepath.rel}"/>
+<property name="masysma.internal.loadpath" value="${masysma.internal.includepath}/co-build/ant-build-template.xml"/>
+<condition property="masysma.internal.load" value="file://${masysma.internal.loadpath}" else="https://raw.githubusercontent.com/m7a/co-build/master/ant-build-template.xml"><resourceexists><file file="${masysma.internal.loadpath}"/></resourceexists></condition>
+<import><url url="${masysma.internal.load}"/></import>
+
+</project>

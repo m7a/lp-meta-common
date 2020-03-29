@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.2) stable; urgency=medium
+
+  * Add geographiclib-tools. Usage: echo '49.3N 8.2E' | GeoConvert -m
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sun, 29 Mar 2020 21:33:47 +0200
+
 mdvl-meta-common (1.0.1) stable; urgency=medium
 
   * Add missing comma.

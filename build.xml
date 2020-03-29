@@ -20,7 +20,7 @@
 	libjava3d-java, caca-utils, figlet, libgxps-utils, offlineimap,
 	scantailor, maim, chromium, dillo, firmware-realtek, firmware-ipw2x00,
 	firmware-intelwimax, firmware-atheros, firmware-iwlwifi,
-	firmware-ralink, firmware-qlogic, firmware-netxen,
+	firmware-ralink, firmware-qlogic, firmware-netxen, geographiclib-tools,
 	network-manager-gnome, mplayer, ada-reference-manual-2012, maxima,
 	setserial, minicom, virt-manager, qemu, qemu-kvm, libvirt-clients,
 	libvirt0, libvirt-daemon, libvirt-daemon-system, texlive-base,
@@ -30,7 +30,8 @@
 	texlive-latex-base, texlive-latex-extra, texlive-latex-recommended,
 	texlive-science | texlive-math-extra, texlive-pictures,
 	texlive-pstricks, texlive-science, xscreensaver-data-extra, zpaq,
-	mdvl-ma-capsblinker, mdvl-open-cl-info, mdvl-maerct</property>
+	mdvl-ma-capsblinker, mdvl-open-cl-info, mdvl-maerct,
+	mdvl-emltopdfconverter, mdvl-websters-dictionary</property>
 <property name="mdpc.recommends"
 	>alsa-oss:i386, umlet, openshot, eog, xawtv</property>
 <property name="mdpc.descrs"

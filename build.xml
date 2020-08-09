@@ -21,7 +21,7 @@
 	scantailor, maim, chromium, dillo, firmware-realtek, firmware-ipw2x00,
 	firmware-intelwimax, firmware-atheros, firmware-iwlwifi,
 	firmware-ralink, firmware-qlogic, firmware-netxen, geographiclib-tools,
-	network-manager-gnome, mplayer, ada-reference-manual-2012, maxima,
+	network-manager-gnome, mpv, moc, ada-reference-manual-2012, maxima,
 	setserial, minicom, virt-manager, qemu, qemu-kvm, libvirt-clients,
 	libvirt0, libvirt-daemon, libvirt-daemon-system, texlive-base, ffmpeg,
 	texlive-binaries, texlive-extra-utils, texlive-font-utils,

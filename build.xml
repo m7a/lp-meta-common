@@ -10,8 +10,10 @@
 <!-- METAPACKGAGE SPECIFIC DETAILS -->
 <property name="mdpc.name" value="mdvl-meta-common"/>
 <property name="mdpc.depends"
-	>mdvl-meta-reduced, inkscape, apache2, alsa-tools, alsa-utils,
-	libreoffice, libreoffice-gtk3, hugin, sane-utils, gimp-dds, mesa-utils,
+	>mdvl-meta-reduced, mdvl-ma-capsblinker, mdvl-open-cl-info, mdvl-maerct,
+	mdvl-emltopdfconverter, mdvl-websters-dictionary,
+        inkscape, apache2, alsa-tools, alsa-utils, libreoffice,
+        libreoffice-gtk3, hugin, sane-utils, gimp-dds, mesa-utils,
 	gimp-plugin-registry, geda-gschem, icewm, sqlitebrowser, valgrind,
 	xserver-xorg-video-all, thunar, xarchiver, pdfposter, highlight, gimp,
 	glances, vlc, zenity, cups, libcups2, libasound2-plugins, visualvm,
@@ -22,16 +24,15 @@
 	firmware-intelwimax, firmware-atheros, firmware-iwlwifi,
 	firmware-ralink, firmware-qlogic, firmware-netxen, geographiclib-tools,
 	network-manager-gnome, mpv, moc, ada-reference-manual-2012, maxima,
-	setserial, minicom, virt-manager, qemu, qemu-kvm, libvirt-clients,
-	libvirt0, libvirt-daemon, libvirt-daemon-system, texlive-base, ffmpeg,
-	texlive-binaries, texlive-extra-utils, texlive-font-utils,
-	texlive-fonts-extra, texlive-fonts-recommended, texlive-games,
-	texlive-generic-extra, texlive-generic-recommended, texlive-lang-german,
-	texlive-latex-base, texlive-latex-extra, texlive-latex-recommended,
-	texlive-science | texlive-math-extra, texlive-pictures,
-	texlive-pstricks, texlive-science, xscreensaver-data-extra, zpaq,
-	mdvl-ma-capsblinker, mdvl-open-cl-info, mdvl-maerct,
-	mdvl-emltopdfconverter, mdvl-websters-dictionary</property>
+	setserial, minicom, virt-manager, qemu, qemu-system-x86 | qemu-kvm,
+        libvirt-clients, libvirt0, libvirt-daemon, libvirt-daemon-system,
+        texlive-base, ffmpeg, texlive-binaries, texlive-extra-utils,
+        texlive-font-utils, texlive-fonts-extra, texlive-fonts-recommended,
+        texlive-games, texlive-generic-extra, texlive-generic-recommended,
+        texlive-lang-german, texlive-latex-base, texlive-latex-extra,
+        texlive-latex-recommended, texlive-science | texlive-math-extra,
+        texlive-pictures, texlive-pstricks, texlive-science,
+        xscreensaver-data-extra, zpaq</property>
 <property name="mdpc.recommends"
 	>alsa-oss:i386, umlet, openshot, eog, xawtv</property>
 <property name="mdpc.descrs"

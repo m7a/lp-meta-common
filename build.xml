@@ -12,6 +12,7 @@
 <property name="mdpc.depends"
 	>mdvl-meta-reduced, mdvl-ma-capsblinker, mdvl-open-cl-info, mdvl-maerct,
 	mdvl-emltopdfconverter, mdvl-websters-dictionary,
+	mdvl-matrix-screensaver, mdvl-pressed-keys,
         inkscape, apache2, alsa-tools, alsa-utils, libreoffice,
         libreoffice-gtk3, hugin, sane-utils, gimp-dds, mesa-utils,
 	gimp-plugin-registry, geda-gschem, icewm, sqlitebrowser, valgrind,

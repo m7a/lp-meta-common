@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.7) stable; urgency=medium
+
+  * Add dependency on systemd-sysv.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Fri, 28 Aug 2020 03:34:59 +0200
+
 mdvl-meta-common (1.0.6) stable; urgency=medium
 
   * Fix qemu-kvm dependency for Debian sid.

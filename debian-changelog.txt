@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.9) stable; urgency=medium
+
+  * Add dependency on mdvl-conf-gui.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Mon, 31 Aug 2020 23:23:18 +0200
+
 mdvl-meta-common (1.0.8) stable; urgency=medium
 
   * Add dependencies on mdvl-matrix-screensaver and mdvl-pressed-keys.

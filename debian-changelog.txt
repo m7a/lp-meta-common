@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.10) stable; urgency=medium
+
+  * Add dependency on ZFS (!)
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Wed, 09 Sep 2020 22:19:25 +0200
+
 mdvl-meta-common (1.0.9) stable; urgency=medium
 
   * Add dependency on mdvl-conf-gui.

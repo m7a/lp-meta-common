@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.13) stable; urgency=medium
+
+  * Add dependency on mdvl-bruteforce.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Fri, 23 Oct 2020 02:06:45 +0200
+
 mdvl-meta-common (1.0.12) stable; urgency=medium
 
   * Add dependency on new mdvl-pdfscissors package.

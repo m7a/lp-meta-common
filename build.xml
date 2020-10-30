@@ -14,7 +14,7 @@
 	mdvl-emltopdfconverter, mdvl-pdfscissors, mdvl-websters-dictionary,
         mdvl-conf-gui, mdvl-matrix-screensaver, mdvl-pressed-keys,
         mdvl-java-nostalgic-tools, mdvl-bruteforce,
-        inkscape, apache2, alsa-tools, alsa-utils, libreoffice, wkhtmltopdf,
+        inkscape, alsa-tools, alsa-utils, libreoffice, wkhtmltopdf,
         libreoffice-gtk3, hugin, sane-utils, gimp-dds, mesa-utils,
 	gimp-plugin-registry, geda-gschem, icewm, sqlitebrowser, valgrind,
 	xserver-xorg-video-all, thunar, xarchiver, pdfposter, highlight, gimp,

@@ -34,7 +34,7 @@
         texlive-lang-german, texlive-latex-base, texlive-latex-extra,
         texlive-latex-recommended, texlive-science | texlive-math-extra,
         texlive-pictures, texlive-pstricks, texlive-science, systemd-sysv,
-        xscreensaver-data-extra, zpaq</property>
+        xscreensaver-data-extra, zpaq, firejail</property>
 <property name="mdpc.recommends"
 	>alsa-oss:i386, umlet, openshot, eog, xawtv</property>
 <property name="mdpc.descrs"

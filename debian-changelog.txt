@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.18) stable; urgency=medium
+
+  * Add dependency on mdvl-gamuhr.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Tue, 17 Nov 2020 11:26:38 +0100
+
 mdvl-meta-common (1.0.17) stable; urgency=medium
 
   * Add dependency on xtightvncviewer.

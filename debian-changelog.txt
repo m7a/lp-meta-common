@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.19) stable; urgency=medium
+
+  * Add dependency on shellcheck.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sat, 21 Nov 2020 15:44:10 +0100
+
 mdvl-meta-common (1.0.18) stable; urgency=medium
 
   * Add dependency on mdvl-gamuhr.

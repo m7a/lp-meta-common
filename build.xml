@@ -15,7 +15,7 @@
         mdvl-conf-gui, mdvl-matrix-screensaver, mdvl-pressed-keys,
         mdvl-java-nostalgic-tools, mdvl-gamuhr, mdvl-bruteforce, mdvl-gpdfx,
         inkscape, alsa-tools, alsa-utils, libreoffice, wkhtmltopdf,
-        libreoffice-gtk3, hugin, sane-utils, gimp-dds, mesa-utils,
+        libreoffice-gtk3, hugin, sane-utils, gimp-dds, mesa-utils, shellcheck,
 	gimp-plugin-registry, geda-gschem, icewm, sqlitebrowser, valgrind,
 	xserver-xorg-video-all, thunar, xarchiver, pdfposter, highlight, gimp,
 	glances, vlc, zenity, cups, libcups2, libasound2-plugins, visualvm,

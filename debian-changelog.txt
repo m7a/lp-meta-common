@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.20) stable; urgency=medium
+
+  * Add dependency on pdftk.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Tue, 15 Dec 2020 19:00:04 +0100
+
 mdvl-meta-common (1.0.19) stable; urgency=medium
 
   * Add dependency on shellcheck.

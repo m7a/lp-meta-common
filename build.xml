@@ -20,7 +20,7 @@
 	xserver-xorg-video-all, thunar, xarchiver, pdfposter, highlight, gimp,
 	glances, vlc, zenity, cups, libcups2, libasound2-plugins, visualvm,
 	dstat, courier-base, vim-latexsuite, deborphan, gmtp, fail2ban,
-	dovecot-sieve, mousepad, streamripper, dia, tesseract-ocr,
+	dovecot-sieve, mousepad, streamripper, dia, tesseract-ocr, xdotool,
 	libjava3d-java, caca-utils, figlet, libgxps-utils, offlineimap,
 	scantailor, maim, chromium, dillo, firmware-realtek, firmware-ipw2x00,
 	firmware-intelwimax, firmware-atheros, firmware-iwlwifi,
@@ -34,7 +34,8 @@
         texlive-lang-german, texlive-latex-base, texlive-latex-extra,
         texlive-latex-recommended, texlive-science | texlive-math-extra,
         texlive-pictures, texlive-pstricks, texlive-science, systemd-sysv,
-        xscreensaver-data-extra, zpaq, firejail, xtightvncviewer</property>
+        xscreensaver-data-extra, zpaq, firejail, xtightvncviewer,
+	pdftk</property>
 <property name="mdpc.recommends"
 	>alsa-oss:i386, umlet, openshot, eog, xawtv</property>
 <property name="mdpc.descrs"

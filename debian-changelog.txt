@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.25) stable; urgency=medium
+
+  * Add dependency on new package mdvl-conf-monitoring.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Mon, 03 May 2021 00:31:23 +0200
+
 mdvl-meta-common (1.0.24) stable; urgency=medium
 
   * Prefer official umlet if available.

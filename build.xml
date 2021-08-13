@@ -17,7 +17,7 @@
 	umlet | mdvl-umlet, mdvl-conf-monitoring,
         inkscape, alsa-tools, alsa-utils, libreoffice, wkhtmltopdf,
         libreoffice-gtk3, hugin, sane-utils, gimp-dds, mesa-utils, shellcheck,
-	gimp-plugin-registry, geda-gschem | lepton-geda, icewm, sqlitebrowser,
+	gimp-plugin-registry, icewm, sqlitebrowser,
 	valgrind, xserver-xorg-video-all, thunar, xarchiver, pdfposter,
 	highlight, gimp, vlc, zenity, cups, libcups2, libasound2-plugins,
 	visualvm, dstat, courier-base, vim-latexsuite, deborphan, gmtp,
@@ -38,7 +38,8 @@
         xscreensaver-data-extra, zpaq, firejail, xtightvncviewer,
 	pdftk, remmina, xtrlock, lcov</property>
 <property name="mdpc.recommends"
-	>alsa-oss:i386, umlet, scantailor, glances, openshot, eog</property>
+	>alsa-oss:i386, umlet, scantailor, glances, openshot, eog,
+	geda-gschem | lepton-geda</property>
 <property name="mdpc.descrs"
 	>MDVL Metapackage for DVD installations</property>
 <property name="mdpc.descrl">

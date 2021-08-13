@@ -17,13 +17,13 @@
 	umlet | mdvl-umlet, mdvl-conf-monitoring,
         inkscape, alsa-tools, alsa-utils, libreoffice, wkhtmltopdf,
         libreoffice-gtk3, hugin, sane-utils, gimp-dds, mesa-utils, shellcheck,
-	gimp-plugin-registry, geda-gschem, icewm, sqlitebrowser, valgrind,
-	xserver-xorg-video-all, thunar, xarchiver, pdfposter, highlight, gimp,
-	glances, vlc, zenity, cups, libcups2, libasound2-plugins, visualvm,
-	dstat, courier-base, vim-latexsuite, deborphan, gmtp, fail2ban,
-	dovecot-sieve, mousepad, streamripper, dia, tesseract-ocr, xdotool,
-	libjava3d-java, caca-utils, figlet, libgxps-utils, offlineimap,
-	scantailor, maim, chromium, dillo, firmware-realtek, firmware-ipw2x00,
+	gimp-plugin-registry, geda-gschem | lepton-geda, icewm, sqlitebrowser,
+	valgrind, xserver-xorg-video-all, thunar, xarchiver, pdfposter,
+	highlight, gimp, vlc, zenity, cups, libcups2, libasound2-plugins,
+	visualvm, dstat, courier-base, vim-latexsuite, deborphan, gmtp,
+	fail2ban, dovecot-sieve, mousepad, streamripper, dia, tesseract-ocr,
+	xdotool, libjava3d-java, caca-utils, figlet, libgxps-utils, offlineimap,
+	maim, chromium, dillo, firmware-realtek, firmware-ipw2x00,
 	firmware-intelwimax, firmware-atheros, firmware-iwlwifi,
 	firmware-ralink, firmware-qlogic, firmware-netxen, geographiclib-tools,
 	network-manager-gnome, mpv, moc, ada-reference-manual-2012, maxima,
@@ -31,14 +31,15 @@
         libvirt-clients, libvirt0, libvirt-daemon, libvirt-daemon-system,
         texlive-base, ffmpeg, texlive-binaries, texlive-extra-utils,
         texlive-font-utils, texlive-fonts-extra, texlive-fonts-recommended,
-        texlive-games, texlive-generic-extra, texlive-generic-recommended,
+        texlive-games, texlive-plain-generic,
         texlive-lang-german, texlive-latex-base, texlive-latex-extra,
         texlive-latex-recommended, texlive-science | texlive-math-extra,
         texlive-pictures, texlive-pstricks, texlive-science, systemd-sysv,
         xscreensaver-data-extra, zpaq, firejail, xtightvncviewer,
 	pdftk, remmina, xtrlock, lcov</property>
 <property name="mdpc.recommends"
-	>alsa-oss:i386, umlet, openshot, eog, xawtv</property>
+	>alsa-oss:i386, umlet, scantailor, glances, openshot, eog,
+	</property>
 <property name="mdpc.descrs"
 	>MDVL Metapackage for DVD installations</property>
 <property name="mdpc.descrl">

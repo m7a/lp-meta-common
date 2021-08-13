@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.27) stable; urgency=medium
+
+  * Fix syntax error.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Fri, 13 Aug 2021 02:11:43 +0200
+
 mdvl-meta-common (1.0.26) stable; urgency=medium
 
   * Remove dependency on glances, scantailor and fix texlive dependencies for

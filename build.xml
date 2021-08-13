@@ -38,8 +38,7 @@
         xscreensaver-data-extra, zpaq, firejail, xtightvncviewer,
 	pdftk, remmina, xtrlock, lcov</property>
 <property name="mdpc.recommends"
-	>alsa-oss:i386, umlet, scantailor, glances, openshot, eog,
-	</property>
+	>alsa-oss:i386, umlet, scantailor, glances, openshot, eog</property>
 <property name="mdpc.descrs"
 	>MDVL Metapackage for DVD installations</property>
 <property name="mdpc.descrl">

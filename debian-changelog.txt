@@ -1,181 +1,187 @@
+mdvl-meta-common (1.0.30) stable; urgency=medium
+
+  * Add dependency on mdvl-alire.
+
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Sun, 03 Apr 2022 23:15:04 +0200
+
 mdvl-meta-common (1.0.29) stable; urgency=medium
 
   * Add dependency on mdvl-highlight-pointer.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Fri, 17 Sep 2021 23:24:45 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Fri, 17 Sep 2021 23:24:45 +0200
 
 mdvl-meta-common (1.0.28) stable; urgency=medium
 
   * Downgrade geda packages to Recommends because they are currently not
     available in Debian Bullseye
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Fri, 13 Aug 2021 02:12:55 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Fri, 13 Aug 2021 02:12:55 +0200
 
 mdvl-meta-common (1.0.27) stable; urgency=medium
 
   * Fix syntax error.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Fri, 13 Aug 2021 02:11:43 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Fri, 13 Aug 2021 02:11:43 +0200
 
 mdvl-meta-common (1.0.26) stable; urgency=medium
 
   * Remove dependency on glances, scantailor and fix texlive dependencies for
     use with Debian Bullseye.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Fri, 13 Aug 2021 02:08:58 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Fri, 13 Aug 2021 02:08:58 +0200
 
 mdvl-meta-common (1.0.25) stable; urgency=medium
 
   * Add dependency on new package mdvl-conf-monitoring.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Mon, 03 May 2021 00:31:23 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Mon, 03 May 2021 00:31:23 +0200
 
 mdvl-meta-common (1.0.24) stable; urgency=medium
 
   * Prefer official umlet if available.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Mon, 26 Apr 2021 14:20:43 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Mon, 26 Apr 2021 14:20:43 +0200
 
 mdvl-meta-common (1.0.23) stable; urgency=medium
 
   * Add dependency on new package mdvl-umlet.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sun, 25 Apr 2021 23:50:51 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Sun, 25 Apr 2021 23:50:51 +0200
 
 mdvl-meta-common (1.0.22) stable; urgency=medium
 
   * Add dependency on lcov.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Tue, 06 Apr 2021 14:35:59 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Tue, 06 Apr 2021 14:35:59 +0200
 
 mdvl-meta-common (1.0.21) stable; urgency=medium
 
   * Add dependencies on remmina and xtrlock.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sun, 28 Mar 2021 20:43:43 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Sun, 28 Mar 2021 20:43:43 +0200
 
 mdvl-meta-common (1.0.20) stable; urgency=medium
 
   * Add dependency on pdftk.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Tue, 15 Dec 2020 19:00:04 +0100
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Tue, 15 Dec 2020 19:00:04 +0100
 
 mdvl-meta-common (1.0.19) stable; urgency=medium
 
   * Add dependency on shellcheck.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sat, 21 Nov 2020 15:44:10 +0100
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Sat, 21 Nov 2020 15:44:10 +0100
 
 mdvl-meta-common (1.0.18) stable; urgency=medium
 
   * Add dependency on mdvl-gamuhr.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Tue, 17 Nov 2020 11:26:38 +0100
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Tue, 17 Nov 2020 11:26:38 +0100
 
 mdvl-meta-common (1.0.17) stable; urgency=medium
 
   * Add dependency on xtightvncviewer.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Tue, 17 Nov 2020 11:07:04 +0100
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Tue, 17 Nov 2020 11:07:04 +0100
 
 mdvl-meta-common (1.0.16) stable; urgency=medium
 
   * Add dependency on mdvl-gpdfx.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sat, 07 Nov 2020 18:20:16 +0100
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Sat, 07 Nov 2020 18:20:16 +0100
 
 mdvl-meta-common (1.0.15) stable; urgency=medium
 
   * Add dependency on firejail.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sat, 07 Nov 2020 00:43:53 +0100
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Sat, 07 Nov 2020 00:43:53 +0100
 
 mdvl-meta-common (1.0.14) stable; urgency=medium
 
   * Remove apache2 dependency now that lighttpd is part of mdvl-meta-mincli.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Fri, 30 Oct 2020 23:52:39 +0100
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Fri, 30 Oct 2020 23:52:39 +0100
 
 mdvl-meta-common (1.0.13) stable; urgency=medium
 
   * Add dependency on mdvl-bruteforce.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Fri, 23 Oct 2020 02:06:45 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Fri, 23 Oct 2020 02:06:45 +0200
 
 mdvl-meta-common (1.0.12) stable; urgency=medium
 
   * Add dependency on new mdvl-pdfscissors package.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Thu, 17 Sep 2020 00:17:43 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Thu, 17 Sep 2020 00:17:43 +0200
 
 mdvl-meta-common (1.0.11) stable; urgency=medium
 
   * Add dependency on nostalgic Java tools.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sun, 13 Sep 2020 21:42:54 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Sun, 13 Sep 2020 21:42:54 +0200
 
 mdvl-meta-common (1.0.10) stable; urgency=medium
 
   * Add dependency on ZFS (!)
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Wed, 09 Sep 2020 22:19:25 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Wed, 09 Sep 2020 22:19:25 +0200
 
 mdvl-meta-common (1.0.9) stable; urgency=medium
 
   * Add dependency on mdvl-conf-gui.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Mon, 31 Aug 2020 23:23:18 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Mon, 31 Aug 2020 23:23:18 +0200
 
 mdvl-meta-common (1.0.8) stable; urgency=medium
 
   * Add dependencies on mdvl-matrix-screensaver and mdvl-pressed-keys.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sat, 29 Aug 2020 00:50:23 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Sat, 29 Aug 2020 00:50:23 +0200
 
 mdvl-meta-common (1.0.7) stable; urgency=medium
 
   * Add dependency on systemd-sysv.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Fri, 28 Aug 2020 03:34:59 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Fri, 28 Aug 2020 03:34:59 +0200
 
 mdvl-meta-common (1.0.6) stable; urgency=medium
 
   * Fix qemu-kvm dependency for Debian sid.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Fri, 21 Aug 2020 02:42:56 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Fri, 21 Aug 2020 02:42:56 +0200
 
 mdvl-meta-common (1.0.5) stable; urgency=medium
 
   * Add dependency on moc.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sun, 09 Aug 2020 02:24:04 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Sun, 09 Aug 2020 02:24:04 +0200
 
 mdvl-meta-common (1.0.4) stable; urgency=medium
 
   * Add dependency on libreoffice-gtk3 for integration.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Thu, 16 Jul 2020 16:05:41 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Thu, 16 Jul 2020 16:05:41 +0200
 
 mdvl-meta-common (1.0.3) stable; urgency=medium
 
   * Add dependency on ffmpeg
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sun, 19 Apr 2020 17:09:36 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Sun, 19 Apr 2020 17:09:36 +0200
 
 mdvl-meta-common (1.0.2) stable; urgency=medium
 
   * Add geographiclib-tools. Usage: echo '49.3N 8.2E' | GeoConvert -m
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sun, 29 Mar 2020 21:33:47 +0200
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Sun, 29 Mar 2020 21:33:47 +0200
 
 mdvl-meta-common (1.0.1) stable; urgency=medium
 
   * Add missing comma.
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sat, 21 Mar 2020 23:34:10 +0100
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Sat, 21 Mar 2020 23:34:10 +0100
 
 mdvl-meta-common (1.0.0) stable; urgency=medium
 
   * Package created with MDPC 2
 
- -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sat, 21 Mar 2020 23:32:45 +0100
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Sat, 21 Mar 2020 23:32:45 +0100

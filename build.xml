@@ -12,7 +12,7 @@
 <property name="mdpc.depends"
 	>mdvl-meta-reduced, mdvl-ma-capsblinker, mdvl-open-cl-info, mdvl-maerct,
 	mdvl-emltopdfconverter, mdvl-pdfscissors, mdvl-websters-dictionary,
-        mdvl-conf-gui, mdvl-matrix-screensaver, mdvl-pressed-keys,
+        mdvl-conf-gui, mdvl-matrix-screensaver, mdvl-pressed-keys, mdvl-alire,
         mdvl-java-nostalgic-tools, mdvl-gamuhr, mdvl-bruteforce, mdvl-gpdfx,
 	umlet | mdvl-umlet, mdvl-conf-monitoring, mdvl-highlight-pointer,
         inkscape, alsa-tools, alsa-utils, libreoffice, wkhtmltopdf,

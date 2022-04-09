@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.31) stable; urgency=medium
+
+  * Add dependency on new package mdvl-elf2uf2.
+
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Sun, 10 Apr 2022 01:34:51 +0200
+
 mdvl-meta-common (1.0.30) stable; urgency=medium
 
   * Add dependency on mdvl-alire.

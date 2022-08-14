@@ -14,7 +14,7 @@
 	mdvl-emltopdfconverter, mdvl-pdfscissors, mdvl-websters-dictionary,
 	mdvl-conf-gui, mdvl-matrix-screensaver, mdvl-pressed-keys, mdvl-alire,
 	mdvl-java-nostalgic-tools, mdvl-gamuhr, mdvl-bruteforce, mdvl-gpdfx,
-	mdvl-elf2uf2,
+	mdvl-elf2uf2, mdvl-bupstash,
 	umlet | mdvl-umlet, mdvl-conf-monitoring, mdvl-highlight-pointer,
 	inkscape, alsa-tools, alsa-utils, libreoffice, wkhtmltopdf,
 	libreoffice-gtk3, hugin, sane-utils, gimp-dds, mesa-utils, shellcheck,

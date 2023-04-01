@@ -37,7 +37,7 @@
 	texlive-latex-recommended, texlive-science | texlive-math-extra,
 	texlive-pictures, texlive-pstricks, texlive-science, systemd-sysv,
 	xscreensaver-data-extra, zpaq, firejail, xtightvncviewer,
-	pdftk, remmina, xtrlock, lcov</property>
+	pdftk, remmina, xtrlock, lcov, picocom</property>
 <property name="mdpc.recommends"
 	>alsa-oss:i386, umlet, scantailor, glances, openshot, eog,
 	geda-gschem | lepton-geda</property>

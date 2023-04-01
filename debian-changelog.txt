@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.33) stable; urgency=medium
+
+  * Add dependency on picocom.
+
+ -- Ma_Sys.ma Linux-Fan <info@masysma.net>  Sat, 01 Apr 2023 15:32:20 +0200
+
 mdvl-meta-common (1.0.32) stable; urgency=medium
 
   * Add dependency on mdvl-bupstash.

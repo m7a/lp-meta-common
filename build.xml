@@ -14,7 +14,7 @@
 	mdvl-emltopdfconverter, mdvl-pdfscissors, mdvl-websters-dictionary,
 	mdvl-conf-gui, mdvl-matrix-screensaver, mdvl-pressed-keys, mdvl-alire,
 	mdvl-java-nostalgic-tools, mdvl-gamuhr, mdvl-bruteforce, mdvl-gpdfx,
-	mdvl-elf2uf2, mdvl-bupstash,
+	mdvl-elf2uf2, 
 	umlet | mdvl-umlet, mdvl-conf-monitoring, mdvl-highlight-pointer,
 	inkscape, alsa-tools, alsa-utils, libreoffice, wkhtmltopdf,
 	libreoffice-gtk3, hugin, sane-utils, gimp-dds, mesa-utils, shellcheck,
@@ -38,9 +38,10 @@
 	texlive-pictures, texlive-pstricks, texlive-science, systemd-sysv,
 	xscreensaver-data-extra, zpaq, firejail, xtightvncviewer,
 	pdftk, remmina, xtrlock, lcov, picocom</property>
+<!-- can only recommend bupstash since it is not available on i386! -->
 <property name="mdpc.recommends"
 	>alsa-oss:i386, umlet, scantailor, glances, openshot, eog,
-	geda-gschem | lepton-geda</property>
+	geda-gschem | lepton-geda, mdvl-bupstash</property>
 <property name="mdpc.descrs"
 	>MDVL Metapackage for DVD installations</property>
 <property name="mdpc.descrl">

@@ -16,11 +16,11 @@
 	mdvl-java-nostalgic-tools, mdvl-gamuhr, mdvl-bruteforce, mdvl-gpdfx,
 	mdvl-elf2uf2, 
 	umlet | mdvl-umlet, mdvl-conf-monitoring, mdvl-highlight-pointer,
-	inkscape, alsa-tools, alsa-utils, libreoffice, wkhtmltopdf,
-	libreoffice-gtk3, hugin, sane-utils, gimp-dds, mesa-utils, shellcheck,
+	inkscape, alsa-tools, alsa-utils, wkhtmltopdf,
+	hugin, sane-utils, gimp-dds, mesa-utils, shellcheck,
 	gimp-plugin-registry, icewm, sqlitebrowser,
 	valgrind, xserver-xorg-video-all, thunar, xarchiver, pdfposter,
-	highlight, gimp, vlc, zenity, cups, libcups2, libasound2-plugins,
+	highlight, gimp, zenity, cups, libcups2, libasound2-plugins,
 	visualvm, dstat, courier-base, vim-latexsuite, deborphan, gmtp,
 	fail2ban, dovecot-sieve, mousepad, streamripper, dia, tesseract-ocr,
 	xdotool, libjava3d-java, caca-utils, figlet, libgxps-utils, offlineimap,
@@ -36,7 +36,7 @@
 	texlive-lang-german, texlive-latex-base, texlive-latex-extra,
 	texlive-latex-recommended, texlive-science | texlive-math-extra,
 	texlive-pictures, texlive-pstricks, texlive-science, systemd-sysv,
-	xscreensaver-data-extra, zpaq, firejail, xtightvncviewer,
+	zpaq, firejail, xtightvncviewer,
 	pdftk, remmina, xtrlock, lcov, picocom</property>
 <!-- can only recommend bupstash since it is not available on i386! -->
 <property name="mdpc.recommends"

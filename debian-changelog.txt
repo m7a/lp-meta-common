@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.35) stable; urgency=medium
+
+  * Fix dependencies for bookworm
+
+ -- Ma_Sys.ma Linux-Fan <info@masysma.net>  Sun, 17 Sep 2023 17:55:33 +0200
+
 mdvl-meta-common (1.0.34) stable; urgency=medium
 
   * Downgrade bupstash from dependency to recommends since it cannot be

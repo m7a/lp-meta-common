@@ -1,3 +1,10 @@
+mdvl-meta-common (1.0.37) stable; urgency=medium
+
+  * Remove gimp-dds because it is now integrated according to Debian 11 (!)
+    release notes.
+
+ -- Ma_Sys.ma Linux-Fan <info@masysma.net>  Sun, 11 Feb 2024 20:11:08 +0100
+
 mdvl-meta-common (1.0.36) stable; urgency=medium
 
   * Move dependencies to meta-normal to reduce live DVD size

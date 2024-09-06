@@ -1,3 +1,10 @@
+mdvl-meta-common (1.0.38) stable; urgency=medium
+
+  * Downgrade mdvl-ma-capsblinker to recommends because it often fails to
+    install on new OS releases due to libgnat dependencies...
+
+ -- Ma_Sys.ma Linux-Fan <info@masysma.net>  Fri, 06 Sep 2024 21:36:01 +0200
+
 mdvl-meta-common (1.0.37) stable; urgency=medium
 
   * Remove gimp-dds because it is now integrated according to Debian 11 (!)

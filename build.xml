@@ -16,19 +16,18 @@
 	mdvl-java-nostalgic-tools, mdvl-gamuhr, mdvl-bruteforce, mdvl-gpdfx,
 	mdvl-elf2uf2, 
 	umlet | mdvl-umlet, mdvl-conf-monitoring, mdvl-highlight-pointer,
-	inkscape, alsa-tools, alsa-utils, wkhtmltopdf, hugin, sane-utils,
-	mesa-utils, shellcheck,
-	gimp-plugin-registry, icewm, sqlitebrowser,
+	inkscape, alsa-tools, alsa-utils, wkhtmltopdf, sane-utils,
+	mesa-utils, shellcheck, icewm, sqlitebrowser,
 	valgrind, xserver-xorg-video-all, thunar, xarchiver, pdfposter,
 	highlight, gimp, zenity, cups, libcups2, libasound2-plugins,
 	visualvm, dstat, courier-base, vim-latexsuite, deborphan, gmtp,
-	fail2ban, dovecot-sieve, mousepad, streamripper, dia, tesseract-ocr,
+	fail2ban, dovecot-sieve, mousepad, streamripper, dia,
 	xdotool, libjava3d-java, caca-utils, figlet, libgxps-utils, offlineimap,
 	maim, chromium, dillo, firmware-realtek, firmware-ipw2x00,
 	firmware-atheros, firmware-iwlwifi,
 	firmware-ralink, firmware-qlogic, firmware-netxen, geographiclib-tools,
 	network-manager-gnome, mpv, moc, ada-reference-manual-2012, maxima,
-	setserial, minicom, virt-manager, qemu-system, qemu-user, qemu-kvm,
+	setserial, virt-manager, qemu-system, qemu-user, qemu-kvm,
 	libvirt-clients, libvirt0, libvirt-daemon, libvirt-daemon-system,
 	texlive-base, ffmpeg, texlive-binaries, texlive-extra-utils,
 	texlive-font-utils, texlive-fonts-extra, texlive-fonts-recommended,
@@ -40,8 +39,7 @@
 	pdftk, remmina, xtrlock, lcov, picocom</property>
 <!-- can only recommend bupstash since it is not available on i386! -->
 <property name="mdpc.recommends"
-	>alsa-oss:i386, umlet, scantailor, glances, openshot, eog,
-	geda-gschem | lepton-geda, mdvl-bupstash, mdvl-ma-capsblinker</property>
+	>umlet, mdvl-bupstash, mdvl-ma-capsblinker</property>
 <property name="mdpc.descrs"
 	>MDVL Metapackage for DVD installations</property>
 <property name="mdpc.descrl">

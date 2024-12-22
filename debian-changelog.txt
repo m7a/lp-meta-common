@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.39) stable; urgency=medium
+
+  * Remove packages to shrink DVD image size
+
+ -- Ma_Sys.ma Linux-Fan <info@masysma.net>  Sun, 22 Dec 2024 14:10:15 +0100
+
 mdvl-meta-common (1.0.38) stable; urgency=medium
 
   * Downgrade mdvl-ma-capsblinker to recommends because it often fails to

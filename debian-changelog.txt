@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.42) stable; urgency=medium
+
+  * Move mdvl-emltopdfconverter along with wkhtmltopdf...
+
+ -- Ma_Sys.ma Linux-Fan <info@masysma.net>  Sun, 27 Apr 2025 00:25:29 +0200
+
 mdvl-meta-common (1.0.41) stable; urgency=medium
 
   * Drop deborphan (no longer available in trixie)

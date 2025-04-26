@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.40) stable; urgency=medium
+
+  * Remove wkhtmltopdf (no longer available in trixie)
+
+ -- Ma_Sys.ma Linux-Fan <info@masysma.net>  Sun, 27 Apr 2025 00:12:18 +0200
+
 mdvl-meta-common (1.0.39) stable; urgency=medium
 
   * Remove packages to shrink DVD image size

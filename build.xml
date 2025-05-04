@@ -21,7 +21,7 @@
 	valgrind, xserver-xorg-video-all, thunar, xarchiver, pdfposter,
 	highlight, gimp, zenity, cups, libcups2, libasound2-plugins,
 	visualvm, dstat, courier-base, vim-latexsuite, gmtp,
-	fail2ban, dovecot-sieve, mousepad, streamripper, dia,
+	dovecot-sieve, mousepad, streamripper, dia,
 	xdotool, libjava3d-java, caca-utils, figlet, libgxps-utils, offlineimap,
 	maim, chromium, dillo, firmware-realtek, firmware-ipw2x00,
 	firmware-atheros, firmware-iwlwifi,

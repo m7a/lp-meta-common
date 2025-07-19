@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.47) stable; urgency=medium
+
+  * Move shellcheck to -meta-common
+
+ -- Ma_Sys.ma Linux-Fan <info@masysma.net>  Sat, 19 Jul 2025 20:27:42 +0200
+
 mdvl-meta-common (1.0.46) stable; urgency=medium
 
   * Add X11 dependencies (get VM to run on host)

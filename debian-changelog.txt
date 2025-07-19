@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.46) stable; urgency=medium
+
+  * Add X11 dependencies (get VM to run on host)
+
+ -- Ma_Sys.ma Linux-Fan <info@masysma.net>  Sat, 19 Jul 2025 18:02:58 +0200
+
 mdvl-meta-common (1.0.45) stable; urgency=medium
 
   * Move selected tools to mdvl-meta-normal to reduce DVD size

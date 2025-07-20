@@ -1,3 +1,9 @@
+mdvl-meta-common (1.0.49) stable; urgency=medium
+
+  * Move qemu-system-common to -meta-normal.
+
+ -- Ma_Sys.ma Linux-Fan <info@masysma.net>  Sun, 20 Jul 2025 19:32:05 +0200
+
 mdvl-meta-common (1.0.48) stable; urgency=medium
 
   * Reduce qemu data size
